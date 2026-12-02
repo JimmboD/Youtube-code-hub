@@ -1,0 +1,6 @@
+# Entornos virtuales
+.venv/
+
+# Carpetas
+media/
+__pycache__/
