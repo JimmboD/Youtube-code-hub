@@ -1,0 +1,42 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"Jimmbo"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.54"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "Contador de mobs",
+		"description": "",
+		"min_engine_version": [
+			1,
+			21,
+			120
+		],
+		"uuid": "217ebbd0-bb7c-4543-821b-65b982356084",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "d0eec6d2-7670-409a-a3ae-3e1a31bbcf01",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}
